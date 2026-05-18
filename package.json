@@ -1,0 +1,13 @@
+{
+  "name": "edustream-landing-page",
+  "version": "1.0.0",
+  "description": "Educational platform landing page",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
